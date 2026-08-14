@@ -1,0 +1,27 @@
+.cedesp{
+    display: inline-flex;
+}
+
+
+
+
+.ADM{
+ border:solid 2px black;
+ background-color: red;
+}
+.gastro{
+    border:solid 2px black;
+    background-color: rgb(225, 230, 230);
+    
+}
+
+.Ti{
+    border: solid 2px black;
+    background-color: blue;
+}
+
+h1{
+    text-align: center;
+
+}
+
